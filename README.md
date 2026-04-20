@@ -124,8 +124,4 @@ This project demonstrates how machine learning can be used in healthcare to dete
 
 ---
 
-## 📬 Contact
 
-**Name:** Varshitha C
-**Email:** [varshithavaru27@gmail.com](mailto:varshithavaru27@gmail.com)
-**GitHub:** https://github.com/VarshithaC-wq
